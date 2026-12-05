@@ -5,6 +5,16 @@
     "channelUrl": "https://www.youtube.com/channel/UCyoXW-Dse7fURq30EWl_CUA"
   },
   {
+    "name": "Netplex Movies 2026",
+    "channelId": "UCuqpqRaJJL51ydh801feZJA",
+    "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
+  },
+  {
+    "name": "Ultra Movie Parlour",
+    "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw",
+    "channelUrl": "https://www.youtube.com/channel/UCYauDsl-rswjQGpA0_-Z9Pw"
+  },
+  {
     "name": "Wamindia Movies",
     "channelId": "UCt7_pnSRPKU3bu2GqmgH8gQ",
     "channelUrl": "https://www.youtube.com/channel/UCt7_pnSRPKU3bu2GqmgH8gQ"
@@ -15,19 +25,9 @@
     "channelUrl": "https://www.youtube.com/channel/UCgfO009hB_847kwL6NQnn-w"
   },
   {
-    "name": "Ultra Movie Parlour",
-    "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw",
-    "channelUrl": "https://www.youtube.com/channel/UCYauDsl-rswjQGpA0_-Z9Pw"
-  },
-  {
     "name": "IOF - Hindi",
     "channelId": "UCQ-DyEmlafaU5VVuRVnfsFw",
     "channelUrl": "https://www.youtube.com/channel/UCQ-DyEmlafaU5VVuRVnfsFw"
-  },
-  {
-    "name": "Netplex Movies 2026",
-    "channelId": "UCuqpqRaJJL51ydh801feZJA",
-    "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
   },
   {
     "name": "RKD Studios",
@@ -40,6 +40,11 @@
     "channelUrl": "https://www.youtube.com/channel/UCSx_w4q5PkAOg9i45uMFHmA"
   },
   {
+    "name": "Goldmines Cineplex",
+    "channelId": "UCCrw5RBWF9i8VPt4IxL8IsQ",
+    "channelUrl": "https://www.youtube.com/channel/UCCrw5RBWF9i8VPt4IxL8IsQ"
+  },
+  {
     "name": "Aditya Movies",
     "channelId": "UCX_uPA_dGf7wXjuMEaSKLJA",
     "channelUrl": "https://www.youtube.com/channel/UCX_uPA_dGf7wXjuMEaSKLJA"
@@ -50,9 +55,9 @@
     "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
   },
   {
-    "name": "Goldmines Cineplex",
-    "channelId": "UCCrw5RBWF9i8VPt4IxL8IsQ",
-    "channelUrl": "https://www.youtube.com/channel/UCCrw5RBWF9i8VPt4IxL8IsQ"
+    "name": "GoldminesAction",
+    "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
+    "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
   },
   {
     "name": "Goldmines Housefull",
@@ -63,11 +68,6 @@
     "name": "Goldmines Premiere",
     "channelId": "UCvUctuMp58UD_kQtcWcNCjw",
     "channelUrl": "https://www.youtube.com/channel/UCvUctuMp58UD_kQtcWcNCjw"
-  },
-  {
-    "name": "GoldminesAction",
-    "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
-    "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
   },
   {
     "name": "WamIndia Select Movies",
