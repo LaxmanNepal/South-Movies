@@ -21,8 +21,8 @@
       "durationSeconds": 8345
     },
     "statistics": {
-      "views": 7110873,
-      "likes": 32771
+      "views": 7658553,
+      "likes": 35100
     },
     "publishedAt": "2026-12-04T06:30:07Z",
     "verification": {
@@ -30,8 +30,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 68.28,
-      "recommendationScore": 67.35
+      "trendingScore": 68.16,
+      "recommendationScore": 67.41
     }
   },
   {
@@ -56,8 +56,8 @@
       "durationSeconds": 7840
     },
     "statistics": {
-      "views": 1221697,
-      "likes": 6854
+      "views": 1329600,
+      "likes": 7406
     },
     "publishedAt": "2026-12-04T12:30:39Z",
     "verification": {
@@ -65,8 +65,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 66.34,
-      "recommendationScore": 63.51
+      "trendingScore": 66.22,
+      "recommendationScore": 63.59
     }
   },
   {
@@ -91,8 +91,8 @@
       "durationSeconds": 8638
     },
     "statistics": {
-      "views": 1332843,
-      "likes": 6303
+      "views": 1506420,
+      "likes": 7080
     },
     "publishedAt": "2026-12-04T11:30:16Z",
     "verification": {
@@ -100,8 +100,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 66.2,
-      "recommendationScore": 63.49
+      "trendingScore": 66.13,
+      "recommendationScore": 63.66
     }
   },
   {
@@ -126,8 +126,8 @@
       "durationSeconds": 7548
     },
     "statistics": {
-      "views": 440276,
-      "likes": 1696
+      "views": 741315,
+      "likes": 2940
     },
     "publishedAt": "2026-12-07T12:30:35Z",
     "verification": {
@@ -135,8 +135,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.46,
-      "recommendationScore": 61.17
+      "trendingScore": 65.94,
+      "recommendationScore": 62.3
     }
   },
   {
@@ -161,8 +161,8 @@
       "durationSeconds": 6754
     },
     "statistics": {
-      "views": 3891600,
-      "likes": 20490
+      "views": 4013598,
+      "likes": 20900
     },
     "publishedAt": "2026-11-26T14:30:36Z",
     "verification": {
@@ -170,8 +170,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.42,
-      "recommendationScore": 64.92
+      "trendingScore": 65.24,
+      "recommendationScore": 64.87
     }
   },
   {
@@ -196,8 +196,8 @@
       "durationSeconds": 5343
     },
     "statistics": {
-      "views": 701871,
-      "likes": 2504
+      "views": 748338,
+      "likes": 2599
     },
     "publishedAt": "2026-12-04T10:30:24Z",
     "verification": {
@@ -205,8 +205,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.04,
-      "recommendationScore": 61.69
+      "trendingScore": 64.88,
+      "recommendationScore": 61.7
     }
   },
   {
@@ -231,8 +231,8 @@
       "durationSeconds": 6079
     },
     "statistics": {
-      "views": 285036,
-      "likes": 1016
+      "views": 331793,
+      "likes": 1140
     },
     "publishedAt": "2026-12-07T05:30:05Z",
     "verification": {
@@ -240,8 +240,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.72,
-      "recommendationScore": 60.03
+      "trendingScore": 64.66,
+      "recommendationScore": 60.24
     }
   },
   {
@@ -266,8 +266,8 @@
       "durationSeconds": 7349
     },
     "statistics": {
-      "views": 256083,
-      "likes": 832
+      "views": 285166,
+      "likes": 943
     },
     "publishedAt": "2026-12-07T14:30:08Z",
     "verification": {
@@ -275,8 +275,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.61,
-      "recommendationScore": 59.76
+      "trendingScore": 64.55,
+      "recommendationScore": 59.91
     }
   },
   {
@@ -298,11 +298,11 @@
     "metadata": {
       "year": 2026,
       "genre": [],
-      "durationSeconds": 7382
+      "durationSeconds": 7347
     },
     "statistics": {
-      "views": 79785,
-      "likes": 1022
+      "views": 89458,
+      "likes": 1134
     },
     "publishedAt": "2026-12-03T11:45:26Z",
     "verification": {
@@ -310,8 +310,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.41,
-      "recommendationScore": 58.75
+      "trendingScore": 64.31,
+      "recommendationScore": 58.87
     }
   },
   {
@@ -336,8 +336,8 @@
       "durationSeconds": 5881
     },
     "statistics": {
-      "views": 2717280,
-      "likes": 19030
+      "views": 2764031,
+      "likes": 19376
     },
     "publishedAt": "2026-11-22T03:30:20Z",
     "verification": {
@@ -345,8 +345,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.17,
-      "recommendationScore": 63.85
+      "trendingScore": 64.0,
+      "recommendationScore": 63.79
     }
   },
   {
@@ -371,8 +371,8 @@
       "durationSeconds": 7369
     },
     "statistics": {
-      "views": 231986,
-      "likes": 1839
+      "views": 238790,
+      "likes": 1902
     },
     "publishedAt": "2026-11-30T13:30:11Z",
     "verification": {
@@ -380,8 +380,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.61,
-      "recommendationScore": 59.57
+      "trendingScore": 63.45,
+      "recommendationScore": 59.54
     }
   },
   {
@@ -406,8 +406,8 @@
       "durationSeconds": 8661
     },
     "statistics": {
-      "views": 305465,
-      "likes": 994
+      "views": 314598,
+      "likes": 1004
     },
     "publishedAt": "2026-12-03T12:30:13Z",
     "verification": {
@@ -415,43 +415,43 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.59,
-      "recommendationScore": 59.51
+      "trendingScore": 63.4,
+      "recommendationScore": 59.46
     }
   },
   {
-    "id": "WAzAx_iQQt8",
-    "title": "My Dear Bhootham (2026) New Released Hindi Dubbed Movie | Prabhu Deva, Ashwanth Ashokkumar, Remya",
-    "slug": "my-dear-bhootham-2026-new-released-hindi-dubbed-movie-prabhu-deva-ashwanth-ashokkumar-remya",
-    "youtubeVideoId": "WAzAx_iQQt8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=WAzAx_iQQt8",
-    "thumbnail": "https://i.ytimg.com/vi/WAzAx_iQQt8/maxresdefault.jpg",
+    "id": "tavVSutV9Pc",
+    "title": "Autonagar Surya | New South Action Movie in Hindi Dubbed | Hindi Dubbed Movie | Latest Movie",
+    "slug": "autonagar-surya-new-south-action-movie-in-hindi-dubbed-hindi-dubbed-movie-latest-movie",
+    "youtubeVideoId": "tavVSutV9Pc",
+    "youtubeUrl": "https://www.youtube.com/watch?v=tavVSutV9Pc",
+    "thumbnail": "https://i.ytimg.com/vi/tavVSutV9Pc/maxresdefault.jpg",
     "language": "South Indian",
     "audioLanguage": "Hindi",
     "dubbed": true,
     "creator": {
-      "name": "Goldmines",
-      "channelId": "UCyoXW-Dse7fURq30EWl_CUA",
-      "channelUrl": "https://www.youtube.com/channel/UCyoXW-Dse7fURq30EWl_CUA"
+      "name": "Netplex Movies 2026",
+      "channelId": "UCuqpqRaJJL51ydh801feZJA",
+      "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
     },
-    "description": "A young boy finds a lantern in a cave and opens it to find Karkimuki, the king of all genies. Karkimuki helps the child with various problems in his life and forms a bond with him.\n\n🎬Movie: My Dear Bhootham (Hindi)\n⭐Starcast: Prabhu Deva, Remya Nambeesan, Samyuktha Shanmughanathan, Ashwanth Ashokkumar, Suresh Chandra Menon\n🧐 Director: N. Ragavan\n🎵 Music: D. Imman\n\n#MyDearBhootham #PrabhuDeva #AshwanthAshokkumar #southmovie #childrensday \n-------------------------------------\n\nFor More Movies\nSubscribe:@https://www.youtube.com/GoldminesTelefilms\n\nFollow Us On\nFacebook:@https://www.facebook.com/OfficialGoldminesTeleFilms\n\nInstagram:\nhttps://www.instagram.com/officialgoldminestelefilms\n\nX:\nhttps://x.com/GTelefilms",
+    "description": "Autonagar Surya | New South Action Movie in Hindi Dubbed | Hindi Dubbed Movie | Latest Movie\n\nPresenting the South Action movie ''Autonagar Surya'' starring with the Naga Chaitanya, Samantha Ruth Prabhu, Sai Kumar, Brahmanandam & others \n\nWatch more action movie only on @NetplexMovies2026\n\nMovie Synopsis\nSurya, a young man with a troubled past, spends his childhood in prison after committing a crime. During his imprisonment, he completes his education and develops a passion for mechanical engineering.\n\nAfter being released, he returns to Auto Nagar, an area controlled by powerful gangsters, corrupt politicians and influential businessmen. Determined to fulfil his dream of developing an innovative automobile technology, Surya faces strong opposition from the people controlling the locality.\n\nAs corruption, violence and political power threaten his ambitions, Surya decides to fight against the system and stand up for the ordinary people. His journey turns into a battle for justice, freedom and self-respect.",
     "metadata": {
-      "year": 2026,
+      "year": null,
       "genre": [],
-      "durationSeconds": 6339
+      "durationSeconds": 6789
     },
     "statistics": {
-      "views": 11554295,
-      "likes": 68179
+      "views": 63750,
+      "likes": 303
     },
-    "publishedAt": "2026-11-13T06:30:11Z",
+    "publishedAt": "2026-12-09T12:30:24Z",
     "verification": {
       "status": "verified",
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.41,
-      "recommendationScore": 65.73
+      "trendingScore": 63.38,
+      "recommendationScore": 56.97
     }
   },
   {
@@ -476,8 +476,8 @@
       "durationSeconds": 6193
     },
     "statistics": {
-      "views": 183559,
-      "likes": 857
+      "views": 204318,
+      "likes": 970
     },
     "publishedAt": "2026-12-03T16:00:20Z",
     "verification": {
@@ -485,8 +485,43 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.35,
-      "recommendationScore": 58.7
+      "trendingScore": 63.3,
+      "recommendationScore": 58.86
+    }
+  },
+  {
+    "id": "WAzAx_iQQt8",
+    "title": "My Dear Bhootham (2026) New Released Hindi Dubbed Movie | Prabhu Deva, Ashwanth Ashokkumar, Remya",
+    "slug": "my-dear-bhootham-2026-new-released-hindi-dubbed-movie-prabhu-deva-ashwanth-ashokkumar-remya",
+    "youtubeVideoId": "WAzAx_iQQt8",
+    "youtubeUrl": "https://www.youtube.com/watch?v=WAzAx_iQQt8",
+    "thumbnail": "https://i.ytimg.com/vi/WAzAx_iQQt8/maxresdefault.jpg",
+    "language": "South Indian",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "Goldmines",
+      "channelId": "UCyoXW-Dse7fURq30EWl_CUA",
+      "channelUrl": "https://www.youtube.com/channel/UCyoXW-Dse7fURq30EWl_CUA"
+    },
+    "description": "A young boy finds a lantern in a cave and opens it to find Karkimuki, the king of all genies. Karkimuki helps the child with various problems in his life and forms a bond with him.\n\n🎬Movie: My Dear Bhootham (Hindi)\n⭐Starcast: Prabhu Deva, Remya Nambeesan, Samyuktha Shanmughanathan, Ashwanth Ashokkumar, Suresh Chandra Menon\n🧐 Director: N. Ragavan\n🎵 Music: D. Imman\n\n#MyDearBhootham #PrabhuDeva #AshwanthAshokkumar #southmovie #childrensday \n-------------------------------------\n\nFor More Movies\nSubscribe:@https://www.youtube.com/GoldminesTelefilms\n\nFollow Us On\nFacebook:@https://www.facebook.com/OfficialGoldminesTeleFilms\n\nInstagram:\nhttps://www.instagram.com/officialgoldminestelefilms\n\nX:\nhttps://x.com/GTelefilms",
+    "metadata": {
+      "year": 2026,
+      "genre": [],
+      "durationSeconds": 6339
+    },
+    "statistics": {
+      "views": 11750729,
+      "likes": 69347
+    },
+    "publishedAt": "2026-11-13T06:30:11Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 63.25,
+      "recommendationScore": 65.68
     }
   },
   {
@@ -511,8 +546,8 @@
       "durationSeconds": 7703
     },
     "statistics": {
-      "views": 75846,
-      "likes": 335
+      "views": 88980,
+      "likes": 373
     },
     "publishedAt": "2026-12-07T12:30:02Z",
     "verification": {
@@ -520,8 +555,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.32,
-      "recommendationScore": 57.18
+      "trendingScore": 63.24,
+      "recommendationScore": 57.39
     }
   },
   {
@@ -546,8 +581,8 @@
       "durationSeconds": 7866
     },
     "statistics": {
-      "views": 1373789,
-      "likes": 12093
+      "views": 1390467,
+      "likes": 12177
     },
     "publishedAt": "2026-11-20T10:30:29Z",
     "verification": {
@@ -555,8 +590,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.3,
-      "recommendationScore": 62.46
+      "trendingScore": 63.11,
+      "recommendationScore": 62.37
     }
   },
   {
@@ -581,8 +616,8 @@
       "durationSeconds": 8146
     },
     "statistics": {
-      "views": 518751,
-      "likes": 2900
+      "views": 528787,
+      "likes": 2968
     },
     "publishedAt": "2026-11-27T12:30:36Z",
     "verification": {
@@ -590,8 +625,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.14,
-      "recommendationScore": 60.41
+      "trendingScore": 62.97,
+      "recommendationScore": 60.35
     }
   },
   {
@@ -616,8 +651,8 @@
       "durationSeconds": 6517
     },
     "statistics": {
-      "views": 260314,
-      "likes": 1148
+      "views": 265384,
+      "likes": 1169
     },
     "publishedAt": "2026-12-01T14:30:29Z",
     "verification": {
@@ -625,218 +660,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.12,
-      "recommendationScore": 59.13
-    }
-  },
-  {
-    "id": "ranKOwPOwq0",
-    "title": "DASHING CM BHARATH | New South Indian Movie Dubbed In Hindi 2026 Full | Mahesh Babu | Kiara | Action",
-    "slug": "dashing-cm-bharath-new-south-indian-movie-dubbed-in-hindi-2026-full-mahesh-babu-kiara-action",
-    "youtubeVideoId": "ranKOwPOwq0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ranKOwPOwq0",
-    "thumbnail": "https://i.ytimg.com/vi/ranKOwPOwq0/maxresdefault.jpg",
-    "language": "Telugu",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "Wamindia Movies",
-      "channelId": "UCt7_pnSRPKU3bu2GqmgH8gQ",
-      "channelUrl": "https://www.youtube.com/channel/UCt7_pnSRPKU3bu2GqmgH8gQ"
-    },
-    "description": "Watch Dashing CM Bharath, a powerful Telugu-to-Hindi dubbed political action thriller starring Mahesh Babu, Kiara Advani, Prakash Raj and Sarathkumar. Witness an educated young man's journey from London to the Chief Minister's office as he takes on corruption, powerful politicians and criminal networks.\n\nMovie Story\n\nAfter the sudden death of his father, Bharath, an educated young man from London, unexpectedly becomes the Chief Minister of a state. Determined to eliminate corruption and establish transparent governance, he takes on powerful politicians, influential businessmen and dangerous criminal networks.\n\nHis bold decisions and fearless leadership begin transforming the political landscape, but his fight for justice puts his own life at risk. Can Bharath change the system and deliver the honest governance people deserve?\n\nMovie Details\n\nMovie Name: Dashing CM Bharath\nOriginal Movie Name: Bharat Ane Nenu\nStarring: Mahesh Babu, Kiara Advani, Prakash Raj, R. Sarathkumar, Aamani, Rao Ramesh\nDirector: Koratala Siva\nOriginal Language: Telugu\nAvailable Language: Hindi Dubbed\nGenre: Political Action, Drama, Thriller\n\nLIKE, SHARE & COMMENT and tell us your favourite scene!\n\nSubscribe Wamindia Movies for more South Indian Hindi Dubbed Movies, political action thrillers and blockbuster entertainers.\n\n#DashingCMBharath #BharatAneNenu #MaheshBabu #KiaraAdvani #HindiDubbedMovie #PoliticalThriller #SouthActionCinema #SouthIndianMovies",
-    "metadata": {
-      "year": 2026,
-      "genre": [],
-      "durationSeconds": 9647
-    },
-    "statistics": {
-      "views": 3184391,
-      "likes": 7550
-    },
-    "publishedAt": "2026-11-20T14:30:22Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.71,
-      "recommendationScore": 62.84
-    }
-  },
-  {
-    "id": "eVpnMii4u5Q",
-    "title": "Handsome Guys Hindi Dubbed Full Movie | Korean Movie | Horror Comedy | iofhindi",
-    "slug": "handsome-guys-hindi-dubbed-full-movie-korean-movie-horror-comedy-iofhindi",
-    "youtubeVideoId": "eVpnMii4u5Q",
-    "youtubeUrl": "https://www.youtube.com/watch?v=eVpnMii4u5Q",
-    "thumbnail": "https://i.ytimg.com/vi/eVpnMii4u5Q/maxresdefault.jpg",
-    "language": "Telugu",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "IOF - Hindi",
-      "channelId": "UCQ-DyEmlafaU5VVuRVnfsFw",
-      "channelUrl": "https://www.youtube.com/channel/UCQ-DyEmlafaU5VVuRVnfsFw"
-    },
-    "description": "Click here to Subscribe - https://bit.ly/SubscribeIndoOverseasFilmsHindi\n\nMovie Name: Handsome Guys\nOriginal Title: 핸섬가이즈\nRelease Year: 2024\nRelease Date: 26 June 2024\nLanguage: Korean\nCountry: South Korea\nGenre: Comedy, Horror, Black Comedy\nDirector: Nam Dong-hyup\nScreenplay: Nam Dong-hyup\nBased On: Tucker & Dale vs. Evil\nProduction Company: Hive Media Corp.\nDistributor: Next Entertainment World\nCinematography: Yang Hyun-suk\nEditor: Kim Seon-min\nMusic Director: Kim Ji-hye\nRuntime: 101 Minutes\nBudget: $3.3 Million\nBox Office: $14.4 Million\nCast: Lee Sung-min, Lee Hee-joon, Gong Seung-yeon, Park Ji-hwan,\n\n#handsomeguy #iof #hindidubbed #hindidubbedmoviesnew \n___________________________________ \nEnjoy & stay connected with us!\nSubscribe to Indo Overseas Movies 👉 https://Subscribe.openinapp.co/IndoOverseasFilms\nSubscribe to IOF Hindi 👉 https://Subscribe.openinapp.co/IOFHindi\nSubscribe to IOF Telugu 👉 https://Subscribe.openinapp.co/IOFTelugu\nSubscribe to IOF Tamil 👉 https://Subscribe.openinapp.co/IOFTamil\n\nFollow Us On\nFacebook : https://www.facebook.com/indooverseasfilm\nTwitter : https://twitter.com/IOF_India\nInstagram : https://www.instagram.com/iof_india_/\nLinkedln : https://www.linkedin.com/in/indo-overseas-films-india-1a98b8208/\nWebsite : https://www.indooverseasfilms.com\n\nIn association with Divo - Our YouTube  Partner\n\n#Iof #Indooverseasfilmshindi #Hindidubbedmovies",
-    "metadata": {
-      "year": 2024,
-      "genre": [],
-      "durationSeconds": 4670
-    },
-    "statistics": {
-      "views": 1026906,
-      "likes": 7586
-    },
-    "publishedAt": "2026-11-20T13:30:24Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.57,
-      "recommendationScore": 61.44
-    }
-  },
-  {
-    "id": "KqDWK6WNL3M",
-    "title": "Skylab Hindi Dubbed Movie 2026 Full Movie | Satyadev, Nithya Menen, Rahul Ramakrishna | South Movie",
-    "slug": "skylab-hindi-dubbed-movie-2026-full-movie-satyadev-nithya-menen-rahul-ramakrishna-south-movie",
-    "youtubeVideoId": "KqDWK6WNL3M",
-    "youtubeUrl": "https://www.youtube.com/watch?v=KqDWK6WNL3M",
-    "thumbnail": "https://i.ytimg.com/vi/KqDWK6WNL3M/maxresdefault.jpg",
-    "language": "Telugu",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "Aditya Movies",
-      "channelId": "UCX_uPA_dGf7wXjuMEaSKLJA",
-      "channelUrl": "https://www.youtube.com/channel/UCX_uPA_dGf7wXjuMEaSKLJA"
-    },
-    "description": "Watch & Enjoy SKYLAB Hindi Dubbed Movie 2026 Full Movie, Starring Satyadev, Nithya Menen, Rahul Ramakrishna, Tanikella Bharani, Tharun Bhascker only on Aditya Movies. \n\n#Skylab #Satyadev #NithyaMenen #RahulRamakrishna #HindiMovie #SouthMovie #HindiMovies2026FullMovie #HindiDubbedMovie #SouthIndianMovie #SouthFilm #SouthDubbedMovie #AdityaMovies\n\nMovie Details:\n\nMovie Name: Skylab\nProducer: Umesh Gupta\nPresents: Aditya Movies & Entertainments (India)\nDirector: Vishvak Khanderao\nMusic Director: Prashanth R Vihari \nCast: Nithya Menen, Satyadev, Rahul Ramakrishna, Tanikella Bharani, Tharun Bhascker.\n\nSynopsis: Gauri, Anand and Ramarao are some of the many inhabitants of an eccentric village - Banda Lingampally. When the people of Banda lingampally hear that a Space station, Skylab, is falling right on their village, chaos ensues and it doesn't take long for this tragic turn of events to turn into a comedy.\n\nSubscribe to Aditya Movies for all Latest, Popular, Blockbuster & Superhit Hindi Dubbed Videos. \n\n------------------------------------------------------------------\nFor More Full Movies Subscribe to:\n►https://www.youtube.com/adityamovies\n►Like us on Facebook: http://www.facebook.com/adityamovies\n►Follow us on Instagram: https://www.instagram.com/adityamovies\n\nFor More Telugu Full Movies Subscribe to :\n► https://www.youtube.com/@adityacinemalu\n► Like us on Facebook: https://www.facebook.com/AdityaCinemalu\n► Follow us on Instagram: https://www.instagram.com/adityacinemalu/\n\nFor Bhojpuri Full Movies, Subscribe to:\n►https://bit.ly/3FkFd27\n\nFor Hit & Latest Music:\n►https://www.youtube.com/user/adityamusic\n►Follow us on Twitter: http://www.twitter.com/adityamusic\n►Follow us on LinkedIn: http://bit.ly/2Pp6ze3\n\nFor Devotional Music: \n►https://www.youtube.com/user/adityadevotional\n\n© 2026 Aditya Movies & Entertainments (India) LLP.",
-    "metadata": {
-      "year": 2026,
-      "genre": [],
-      "durationSeconds": 8039
-    },
-    "statistics": {
-      "views": 6102676,
-      "likes": 26416
-    },
-    "publishedAt": "2026-11-14T13:30:11Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.48,
-      "recommendationScore": 64.02
-    }
-  },
-  {
-    "id": "pjeHthj3z1M",
-    "title": "टिक टिक टिक (4K) | Superhit Hindi Dubbed Movie | जयम रवि, निवेथा पेथुराज",
-    "slug": "4k-superhit-hindi-dubbed-movie",
-    "youtubeVideoId": "pjeHthj3z1M",
-    "youtubeUrl": "https://www.youtube.com/watch?v=pjeHthj3z1M",
-    "thumbnail": "https://i.ytimg.com/vi/pjeHthj3z1M/maxresdefault.jpg",
-    "language": "South Indian",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "GoldminesAction",
-      "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
-      "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
-    },
-    "description": "To detonate the huge asteroid which is 7days away from earth with the help of nuclear missile set in space station, team of 6 members travel to space. The hurdles and consequences they faced in this operation will lead them to succeed in their mission is the rest of the story.\n\nMovie:- Tik Tik Tik\nStarcast:- Jayam Ravi, Nivetha Pethuraj, Ramesh Thilak, V. Jayaprakash, Aaron Aziz\nDirected by:- Shakti Soundar Rajan\nMusic by:- D. Imman",
-    "metadata": {
-      "year": null,
-      "genre": [],
-      "durationSeconds": 6795
-    },
-    "statistics": {
-      "views": 120729,
-      "likes": 533
-    },
-    "publishedAt": "2026-12-02T11:30:28Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.38,
-      "recommendationScore": 57.46
-    }
-  },
-  {
-    "id": "Dun5qjJZQqw",
-    "title": "Maaman 2025 | Aishwarya Lekshmi, Soori, Swasika, Kalaivani Bhaskar | Hindi Dubbed Action Movie",
-    "slug": "maaman-2025-aishwarya-lekshmi-soori-swasika-kalaivani-bhaskar-hindi-dubbed-action-movie",
-    "youtubeVideoId": "Dun5qjJZQqw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Dun5qjJZQqw",
-    "thumbnail": "https://i.ytimg.com/vi/Dun5qjJZQqw/maxresdefault.jpg",
-    "language": "South Indian",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "RKD Multiplex",
-      "channelId": "UCL0f2RzwTMJc02Lg9DdcgNw",
-      "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
-    },
-    "description": "Watch Soori and Aishwarya Lekshmi in Maaman, an emotional entertainer that celebrates family, relationships and the power of love.\n\n#maaman #soori #aishwaryalekshmi #swasika #kalaivanibhaskar #nikhilasankar #rajkiran #geethakailasam #prageethsivan #bababaskar #hindiactionfilm #hindidubbed #actionmovie #southaction \n\nSynopsis:\nA special bond between a maternal uncle and his nephew takes an unexpected turn when differences and misunderstandings begin to create distance between them. What follows is an emotional journey filled with arguments, challenges, unexpected twists and moments that will touch your heart.\n\nMovie Credits:\nMovie: Maaman 2025\nDirector - Prasanth Pandiyaraj\nProducer - K. Kumar\nStarcast - Soori, Aishwarya Lekshmi, Nikhila Sankar, Swastika Vijay, Baba Bhaskar, V. Jayaprakash, Bala Saravanan, Raj Kiran, Geetha Kailasam, Kalaivani Bhaskar, Viji Chandrashekhar, Chaya Devi, Umesh Kanth\n\nDisclaimer: We are only the right holders of this content. Any opinions expressed in this Film may purely be of the director or the original producers but are not our personal opinions and we do not assume any responsibility or liability for the same.\n\nJoin Us:\n► YouTube: http://bit.ly/RKDMultiplex\n► Facebook: https://www.facebook.com/RKDStudios\n► Twitter: https://twitter.com/RKDStudios",
-    "metadata": {
-      "year": 2025,
-      "genre": [],
-      "durationSeconds": 8272
-    },
-    "statistics": {
-      "views": 11419444,
-      "likes": 99968
-    },
-    "publishedAt": "2026-11-05T18:30:35Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.31,
-      "recommendationScore": 65.44
-    }
-  },
-  {
-    "id": "w-0COXeIOAc",
-    "title": "SINDHUBAADH | Full South Action Movie in Hindi Dubbed | Vijay Sethupathy | South Action Movie",
-    "slug": "sindhubaadh-full-south-action-movie-in-hindi-dubbed-vijay-sethupathy-south-action-movie",
-    "youtubeVideoId": "w-0COXeIOAc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=w-0COXeIOAc",
-    "thumbnail": "https://i.ytimg.com/vi/w-0COXeIOAc/maxresdefault.jpg",
-    "language": "South Indian",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "Netplex Movies 2026",
-      "channelId": "UCuqpqRaJJL51ydh801feZJA",
-      "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
-    },
-    "description": "SINDHUBAADH | Full South Action Movie in Hindi Dubbed | Vijay Sethupathy | South Action Movie \n\nCredit\nDirector S. U. Arun Kumar\nStory & Screenplay S. U. Arun Kumar\nProducer S. N. Rajarajan\nProducer Shan Sutharsan\nCinematography Vijay Kartik Kannan\nEditor Antony L. Ruben\nMusic Director Yuvan Shankar Raja\nArt Director A. R. Mohan\nSound Designer T. Udaya Kumar\nAction Choreographers Nung, Hari Dinesh\nDance Choreographer M. Sheriff\nCostume Designers Kavitha J, Rohit, Maheswari Chanakyan\nColourist G. Balaji\nVFX A. M. Muthukumaran\nExecutive Producer Girish Kota\nPRO Mounam Ravi\nProduction Companies K Productions, Vansan Movies\n\nSynopsis\nThiru is a small-time thief who makes a living by stealing valuables alongside his young companion, Super. Despite his criminal lifestyle, he is a kind-hearted man who dreams of a better future.\n\nHis life changes when he meets Venba, an outspoken young woman. The two eventually fall in love and get married. However, their happiness is short-lived when Venba travels to Malaysia for work and gets trapped in a dangerous human trafficking operation.\n\nWhen Thiru discovers that his wife has been kidnapped, he travels to Malaysia with Super to rescue her. Facing ruthless criminals and dangerous obstacles in a foreign land, Thiru must overcome his fears and use all his abilities to bring his wife home safely.",
-    "metadata": {
-      "year": null,
-      "genre": [],
-      "durationSeconds": 6261
-    },
-    "statistics": {
-      "views": 58277,
-      "likes": 239
-    },
-    "publishedAt": "2026-12-05T12:30:10Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.27,
-      "recommendationScore": 56.16
+      "trendingScore": 62.93,
+      "recommendationScore": 59.06
     }
   },
   {
@@ -861,8 +686,8 @@
       "durationSeconds": 7025
     },
     "statistics": {
-      "views": 38046,
-      "likes": 117
+      "views": 73943,
+      "likes": 191
     },
     "publishedAt": "2026-12-08T13:00:27Z",
     "verification": {
@@ -870,8 +695,218 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.26,
-      "recommendationScore": 55.34
+      "trendingScore": 62.89,
+      "recommendationScore": 56.72
+    }
+  },
+  {
+    "id": "ranKOwPOwq0",
+    "title": "DASHING CM BHARATH | New South Indian Movie Dubbed In Hindi 2026 Full | Mahesh Babu | Kiara | Action",
+    "slug": "dashing-cm-bharath-new-south-indian-movie-dubbed-in-hindi-2026-full-mahesh-babu-kiara-action",
+    "youtubeVideoId": "ranKOwPOwq0",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ranKOwPOwq0",
+    "thumbnail": "https://i.ytimg.com/vi/ranKOwPOwq0/maxresdefault.jpg",
+    "language": "Telugu",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "Wamindia Movies",
+      "channelId": "UCt7_pnSRPKU3bu2GqmgH8gQ",
+      "channelUrl": "https://www.youtube.com/channel/UCt7_pnSRPKU3bu2GqmgH8gQ"
+    },
+    "description": "Watch Dashing CM Bharath, a powerful Telugu-to-Hindi dubbed political action thriller starring Mahesh Babu, Kiara Advani, Prakash Raj and Sarathkumar. Witness an educated young man's journey from London to the Chief Minister's office as he takes on corruption, powerful politicians and criminal networks.\n\nMovie Story\n\nAfter the sudden death of his father, Bharath, an educated young man from London, unexpectedly becomes the Chief Minister of a state. Determined to eliminate corruption and establish transparent governance, he takes on powerful politicians, influential businessmen and dangerous criminal networks.\n\nHis bold decisions and fearless leadership begin transforming the political landscape, but his fight for justice puts his own life at risk. Can Bharath change the system and deliver the honest governance people deserve?\n\nMovie Details\n\nMovie Name: Dashing CM Bharath\nOriginal Movie Name: Bharat Ane Nenu\nStarring: Mahesh Babu, Kiara Advani, Prakash Raj, R. Sarathkumar, Aamani, Rao Ramesh\nDirector: Koratala Siva\nOriginal Language: Telugu\nAvailable Language: Hindi Dubbed\nGenre: Political Action, Drama, Thriller\n\nLIKE, SHARE & COMMENT and tell us your favourite scene!\n\nSubscribe Wamindia Movies for more South Indian Hindi Dubbed Movies, political action thrillers and blockbuster entertainers.\n\n#DashingCMBharath #BharatAneNenu #MaheshBabu #KiaraAdvani #HindiDubbedMovie #PoliticalThriller #SouthActionCinema #SouthIndianMovies",
+    "metadata": {
+      "year": 2026,
+      "genre": [],
+      "durationSeconds": 9647
+    },
+    "statistics": {
+      "views": 3235285,
+      "likes": 7728
+    },
+    "publishedAt": "2026-11-20T14:30:22Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.54,
+      "recommendationScore": 62.78
+    }
+  },
+  {
+    "id": "eVpnMii4u5Q",
+    "title": "Handsome Guys Hindi Dubbed Full Movie | Korean Movie | Horror Comedy | iofhindi",
+    "slug": "handsome-guys-hindi-dubbed-full-movie-korean-movie-horror-comedy-iofhindi",
+    "youtubeVideoId": "eVpnMii4u5Q",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eVpnMii4u5Q",
+    "thumbnail": "https://i.ytimg.com/vi/eVpnMii4u5Q/maxresdefault.jpg",
+    "language": "Telugu",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "IOF - Hindi",
+      "channelId": "UCQ-DyEmlafaU5VVuRVnfsFw",
+      "channelUrl": "https://www.youtube.com/channel/UCQ-DyEmlafaU5VVuRVnfsFw"
+    },
+    "description": "Click here to Subscribe - https://bit.ly/SubscribeIndoOverseasFilmsHindi\n\nMovie Name: Handsome Guys\nOriginal Title: 핸섬가이즈\nRelease Year: 2024\nRelease Date: 26 June 2024\nLanguage: Korean\nCountry: South Korea\nGenre: Comedy, Horror, Black Comedy\nDirector: Nam Dong-hyup\nScreenplay: Nam Dong-hyup\nBased On: Tucker & Dale vs. Evil\nProduction Company: Hive Media Corp.\nDistributor: Next Entertainment World\nCinematography: Yang Hyun-suk\nEditor: Kim Seon-min\nMusic Director: Kim Ji-hye\nRuntime: 101 Minutes\nBudget: $3.3 Million\nBox Office: $14.4 Million\nCast: Lee Sung-min, Lee Hee-joon, Gong Seung-yeon, Park Ji-hwan,\n\n#handsomeguy #iof #hindidubbed #hindidubbedmoviesnew \n___________________________________ \nEnjoy & stay connected with us!\nSubscribe to Indo Overseas Movies 👉 https://Subscribe.openinapp.co/IndoOverseasFilms\nSubscribe to IOF Hindi 👉 https://Subscribe.openinapp.co/IOFHindi\nSubscribe to IOF Telugu 👉 https://Subscribe.openinapp.co/IOFTelugu\nSubscribe to IOF Tamil 👉 https://Subscribe.openinapp.co/IOFTamil\n\nFollow Us On\nFacebook : https://www.facebook.com/indooverseasfilm\nTwitter : https://twitter.com/IOF_India\nInstagram : https://www.instagram.com/iof_india_/\nLinkedln : https://www.linkedin.com/in/indo-overseas-films-india-1a98b8208/\nWebsite : https://www.indooverseasfilms.com\n\nIn association with Divo - Our YouTube  Partner\n\n#Iof #Indooverseasfilmshindi #Hindidubbedmovies",
+    "metadata": {
+      "year": 2024,
+      "genre": [],
+      "durationSeconds": 4670
+    },
+    "statistics": {
+      "views": 1056823,
+      "likes": 7789
+    },
+    "publishedAt": "2026-11-20T13:30:24Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.41,
+      "recommendationScore": 61.4
+    }
+  },
+  {
+    "id": "pjeHthj3z1M",
+    "title": "टिक टिक टिक (4K) | Superhit Hindi Dubbed Movie | जयम रवि, निवेथा पेथुराज",
+    "slug": "4k-superhit-hindi-dubbed-movie",
+    "youtubeVideoId": "pjeHthj3z1M",
+    "youtubeUrl": "https://www.youtube.com/watch?v=pjeHthj3z1M",
+    "thumbnail": "https://i.ytimg.com/vi/pjeHthj3z1M/maxresdefault.jpg",
+    "language": "South Indian",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "GoldminesAction",
+      "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
+      "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
+    },
+    "description": "To detonate the huge asteroid which is 7days away from earth with the help of nuclear missile set in space station, team of 6 members travel to space. The hurdles and consequences they faced in this operation will lead them to succeed in their mission is the rest of the story.\n\nMovie:- Tik Tik Tik\nStarcast:- Jayam Ravi, Nivetha Pethuraj, Ramesh Thilak, V. Jayaprakash, Aaron Aziz\nDirected by:- Shakti Soundar Rajan\nMusic by:- D. Imman",
+    "metadata": {
+      "year": null,
+      "genre": [],
+      "durationSeconds": 6795
+    },
+    "statistics": {
+      "views": 139024,
+      "likes": 624
+    },
+    "publishedAt": "2026-12-02T11:30:28Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.37,
+      "recommendationScore": 57.7
+    }
+  },
+  {
+    "id": "KqDWK6WNL3M",
+    "title": "Skylab Hindi Dubbed Movie 2026 Full Movie | Satyadev, Nithya Menen, Rahul Ramakrishna | South Movie",
+    "slug": "skylab-hindi-dubbed-movie-2026-full-movie-satyadev-nithya-menen-rahul-ramakrishna-south-movie",
+    "youtubeVideoId": "KqDWK6WNL3M",
+    "youtubeUrl": "https://www.youtube.com/watch?v=KqDWK6WNL3M",
+    "thumbnail": "https://i.ytimg.com/vi/KqDWK6WNL3M/maxresdefault.jpg",
+    "language": "Telugu",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "Aditya Movies",
+      "channelId": "UCX_uPA_dGf7wXjuMEaSKLJA",
+      "channelUrl": "https://www.youtube.com/channel/UCX_uPA_dGf7wXjuMEaSKLJA"
+    },
+    "description": "Watch & Enjoy SKYLAB Hindi Dubbed Movie 2026 Full Movie, Starring Satyadev, Nithya Menen, Rahul Ramakrishna, Tanikella Bharani, Tharun Bhascker only on Aditya Movies. \n\n#Skylab #Satyadev #NithyaMenen #RahulRamakrishna #HindiMovie #SouthMovie #HindiMovies2026FullMovie #HindiDubbedMovie #SouthIndianMovie #SouthFilm #SouthDubbedMovie #AdityaMovies\n\nMovie Details:\n\nMovie Name: Skylab\nProducer: Umesh Gupta\nPresents: Aditya Movies & Entertainments (India)\nDirector: Vishvak Khanderao\nMusic Director: Prashanth R Vihari \nCast: Nithya Menen, Satyadev, Rahul Ramakrishna, Tanikella Bharani, Tharun Bhascker.\n\nSynopsis: Gauri, Anand and Ramarao are some of the many inhabitants of an eccentric village - Banda Lingampally. When the people of Banda lingampally hear that a Space station, Skylab, is falling right on their village, chaos ensues and it doesn't take long for this tragic turn of events to turn into a comedy.\n\nSubscribe to Aditya Movies for all Latest, Popular, Blockbuster & Superhit Hindi Dubbed Videos. \n\n------------------------------------------------------------------\nFor More Full Movies Subscribe to:\n►https://www.youtube.com/adityamovies\n►Like us on Facebook: http://www.facebook.com/adityamovies\n►Follow us on Instagram: https://www.instagram.com/adityamovies\n\nFor More Telugu Full Movies Subscribe to :\n► https://www.youtube.com/@adityacinemalu\n► Like us on Facebook: https://www.facebook.com/AdityaCinemalu\n► Follow us on Instagram: https://www.instagram.com/adityacinemalu/\n\nFor Bhojpuri Full Movies, Subscribe to:\n►https://bit.ly/3FkFd27\n\nFor Hit & Latest Music:\n►https://www.youtube.com/user/adityamusic\n►Follow us on Twitter: http://www.twitter.com/adityamusic\n►Follow us on LinkedIn: http://bit.ly/2Pp6ze3\n\nFor Devotional Music: \n►https://www.youtube.com/user/adityadevotional\n\n© 2026 Aditya Movies & Entertainments (India) LLP.",
+    "metadata": {
+      "year": 2026,
+      "genre": [],
+      "durationSeconds": 8039
+    },
+    "statistics": {
+      "views": 6168653,
+      "likes": 26588
+    },
+    "publishedAt": "2026-11-14T13:30:11Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.31,
+      "recommendationScore": 63.94
+    }
+  },
+  {
+    "id": "w-0COXeIOAc",
+    "title": "SINDHUBAADH | Full South Action Movie in Hindi Dubbed | Vijay Sethupathy | South Action Movie",
+    "slug": "sindhubaadh-full-south-action-movie-in-hindi-dubbed-vijay-sethupathy-south-action-movie",
+    "youtubeVideoId": "w-0COXeIOAc",
+    "youtubeUrl": "https://www.youtube.com/watch?v=w-0COXeIOAc",
+    "thumbnail": "https://i.ytimg.com/vi/w-0COXeIOAc/maxresdefault.jpg",
+    "language": "South Indian",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "Netplex Movies 2026",
+      "channelId": "UCuqpqRaJJL51ydh801feZJA",
+      "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
+    },
+    "description": "SINDHUBAADH | Full South Action Movie in Hindi Dubbed | Vijay Sethupathy | South Action Movie \n\nCredit\nDirector S. U. Arun Kumar\nStory & Screenplay S. U. Arun Kumar\nProducer S. N. Rajarajan\nProducer Shan Sutharsan\nCinematography Vijay Kartik Kannan\nEditor Antony L. Ruben\nMusic Director Yuvan Shankar Raja\nArt Director A. R. Mohan\nSound Designer T. Udaya Kumar\nAction Choreographers Nung, Hari Dinesh\nDance Choreographer M. Sheriff\nCostume Designers Kavitha J, Rohit, Maheswari Chanakyan\nColourist G. Balaji\nVFX A. M. Muthukumaran\nExecutive Producer Girish Kota\nPRO Mounam Ravi\nProduction Companies K Productions, Vansan Movies\n\nSynopsis\nThiru is a small-time thief who makes a living by stealing valuables alongside his young companion, Super. Despite his criminal lifestyle, he is a kind-hearted man who dreams of a better future.\n\nHis life changes when he meets Venba, an outspoken young woman. The two eventually fall in love and get married. However, their happiness is short-lived when Venba travels to Malaysia for work and gets trapped in a dangerous human trafficking operation.\n\nWhen Thiru discovers that his wife has been kidnapped, he travels to Malaysia with Super to rescue her. Facing ruthless criminals and dangerous obstacles in a foreign land, Thiru must overcome his fears and use all his abilities to bring his wife home safely.",
+    "metadata": {
+      "year": null,
+      "genre": [],
+      "durationSeconds": 6261
+    },
+    "statistics": {
+      "views": 67801,
+      "likes": 288
+    },
+    "publishedAt": "2026-12-05T12:30:10Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.29,
+      "recommendationScore": 56.44
+    }
+  },
+  {
+    "id": "Dun5qjJZQqw",
+    "title": "Maaman 2025 | Aishwarya Lekshmi, Soori, Swasika, Kalaivani Bhaskar | Hindi Dubbed Action Movie",
+    "slug": "maaman-2025-aishwarya-lekshmi-soori-swasika-kalaivani-bhaskar-hindi-dubbed-action-movie",
+    "youtubeVideoId": "Dun5qjJZQqw",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Dun5qjJZQqw",
+    "thumbnail": "https://i.ytimg.com/vi/Dun5qjJZQqw/maxresdefault.jpg",
+    "language": "South Indian",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "RKD Multiplex",
+      "channelId": "UCL0f2RzwTMJc02Lg9DdcgNw",
+      "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
+    },
+    "description": "Watch Soori and Aishwarya Lekshmi in Maaman, an emotional entertainer that celebrates family, relationships and the power of love.\n\n#maaman #soori #aishwaryalekshmi #swasika #kalaivanibhaskar #nikhilasankar #rajkiran #geethakailasam #prageethsivan #bababaskar #hindiactionfilm #hindidubbed #actionmovie #southaction \n\nSynopsis:\nA special bond between a maternal uncle and his nephew takes an unexpected turn when differences and misunderstandings begin to create distance between them. What follows is an emotional journey filled with arguments, challenges, unexpected twists and moments that will touch your heart.\n\nMovie Credits:\nMovie: Maaman 2025\nDirector - Prasanth Pandiyaraj\nProducer - K. Kumar\nStarcast - Soori, Aishwarya Lekshmi, Nikhila Sankar, Swastika Vijay, Baba Bhaskar, V. Jayaprakash, Bala Saravanan, Raj Kiran, Geetha Kailasam, Kalaivani Bhaskar, Viji Chandrashekhar, Chaya Devi, Umesh Kanth\n\nDisclaimer: We are only the right holders of this content. Any opinions expressed in this Film may purely be of the director or the original producers but are not our personal opinions and we do not assume any responsibility or liability for the same.\n\nJoin Us:\n► YouTube: http://bit.ly/RKDMultiplex\n► Facebook: https://www.facebook.com/RKDStudios\n► Twitter: https://twitter.com/RKDStudios",
+    "metadata": {
+      "year": 2025,
+      "genre": [],
+      "durationSeconds": 8272
+    },
+    "statistics": {
+      "views": 11489656,
+      "likes": 100308
+    },
+    "publishedAt": "2026-11-05T18:30:35Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.14,
+      "recommendationScore": 65.36
     }
   },
   {
@@ -896,8 +931,8 @@
       "durationSeconds": 8664
     },
     "statistics": {
-      "views": 11901777,
-      "likes": 98445
+      "views": 11938732,
+      "likes": 98571
     },
     "publishedAt": "2026-11-05T18:30:28Z",
     "verification": {
@@ -905,43 +940,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.23,
-      "recommendationScore": 65.42
-    }
-  },
-  {
-    "id": "GgsP0mniiII",
-    "title": "Bengal Tiger | Ravi Teja, Tamannaah Bhatia, Raashi Khanna | Superhit South Action Hindi Dubbed Movie",
-    "slug": "bengal-tiger-ravi-teja-tamannaah-bhatia-raashi-khanna-superhit-south-action-hindi-dubbed-movie",
-    "youtubeVideoId": "GgsP0mniiII",
-    "youtubeUrl": "https://www.youtube.com/watch?v=GgsP0mniiII",
-    "thumbnail": "https://i.ytimg.com/vi/GgsP0mniiII/maxresdefault.jpg",
-    "language": "South Indian",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "RKD Multiplex",
-      "channelId": "UCL0f2RzwTMJc02Lg9DdcgNw",
-      "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
-    },
-    "description": "Enjoy Superhit South Action Hindi Dubbed movie \"Bengal Tiger,\" starring Ravi Teja, Tamannaah Bhatia, Raashii Khanna, Boman Irani, Nassar, Nagineedu, Rao Ramesh, Raghu Babu, Sayaji Shinde, Brahmanandam, Posani Krishna Murali, Prudhvi Raj, Tanikella Bharani, Prabha, Sameer, Surekha Vani, Shyamala, Pragathi, Pavitra Lokesh, Priya. Directed by Sampath Nandi.\n\n#raviteja #raashikhanna #tamannaahbhatia #tammannah #bomanirani #brahmanandam #southmovie #hindidubbed #southaction #southindiancinema \n\nCredits:\nMovie: Bengal Tiger (2015)\nDirector: Sampath Nandi\nProducer: K. K. Radhamohan\nMusic: Bheems Ceciroleo\nStarcast: Ravi Teja, Tamannaah Bhatia, Raashii Khanna, Boman Irani, Nassar, Nagineedu, Rao Ramesh, Raghu Babu, Sayaji Shinde, Brahmanandam, Posani Krishna Murali & others.\n\nDisclaimer: We are only the right holders of this content. Any opinions expressed in this Film may purely be of the director or the original producers but are not our personal opinions and we do not assume any responsibility or liability for the same.\n\nJoin Us:\n► YouTube: http://bit.ly/RKDMultiplex\n► Facebook: https://www.facebook.com/RKDStudios\n► Twitter: https://twitter.com/RKDStudios",
-    "metadata": {
-      "year": 2015,
-      "genre": [],
-      "durationSeconds": 8259
-    },
-    "statistics": {
-      "views": 885432,
-      "likes": 3635
-    },
-    "publishedAt": "2026-11-22T11:30:07Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.02,
-      "recommendationScore": 60.55
+      "trendingScore": 62.06,
+      "recommendationScore": 65.33
     }
   },
   {
@@ -966,7 +966,7 @@
       "durationSeconds": 7377
     },
     "statistics": {
-      "views": 108962,
+      "views": 115000,
       "likes": 0
     },
     "publishedAt": "2026-12-05T12:30:33Z",
@@ -975,43 +975,43 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 61.98,
-      "recommendationScore": 56.6
+      "trendingScore": 61.83,
+      "recommendationScore": 56.62
     }
   },
   {
-    "id": "SnlrvuNIfGE",
-    "title": "Mr. Ghost (2023) Hindi Dubbed Full Movie Chinese Horror Thriller Movie | iofhindi",
-    "slug": "mr-ghost-2023-hindi-dubbed-full-movie-chinese-horror-thriller-movie-iofhindi",
-    "youtubeVideoId": "SnlrvuNIfGE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=SnlrvuNIfGE",
-    "thumbnail": "https://i.ytimg.com/vi/SnlrvuNIfGE/maxresdefault.jpg",
-    "language": "Telugu",
+    "id": "GgsP0mniiII",
+    "title": "Bengal Tiger | Ravi Teja, Tamannaah Bhatia, Raashi Khanna | Superhit South Action Hindi Dubbed Movie",
+    "slug": "bengal-tiger-ravi-teja-tamannaah-bhatia-raashi-khanna-superhit-south-action-hindi-dubbed-movie",
+    "youtubeVideoId": "GgsP0mniiII",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GgsP0mniiII",
+    "thumbnail": "https://i.ytimg.com/vi/GgsP0mniiII/maxresdefault.jpg",
+    "language": "South Indian",
     "audioLanguage": "Hindi",
     "dubbed": true,
     "creator": {
-      "name": "IOF - Hindi",
-      "channelId": "UCQ-DyEmlafaU5VVuRVnfsFw",
-      "channelUrl": "https://www.youtube.com/channel/UCQ-DyEmlafaU5VVuRVnfsFw"
+      "name": "RKD Multiplex",
+      "channelId": "UCL0f2RzwTMJc02Lg9DdcgNw",
+      "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
     },
-    "description": "Click here to Subscribe - https://bit.ly/SubscribeIndoOverseasFilmsHindi\n\nMovie Credits \nMovie: Mr. Ghost (2023)  \nOriginal Title: 阴阳先生  \nDirector: Tao Zhang  \nWriter: Tao Zhang  \nProducer: Yang Yuting  \nStudio: Qishu Youyu Media  \nCountry: China  \nLanguage: Mandarin Chinese  \nGenre: Horror / Mystery / Thriller  \nRelease Date: 20 August 2023  \nRuntime: 109 Minutes  \nCast: Zhang He, Fu Xiaoshuang, Gao Chenglong, Gong Hanlin, Liu Yiwei, Wang Zhipeng, Hou Tongjiang\n\n#mrghost #hindidubbedmovienew #2023movie #iof #chinese \n___________________________________ \nEnjoy & stay connected with us!\nSubscribe to Indo Overseas Movies 👉 https://Subscribe.openinapp.co/IndoOverseasFilms\nSubscribe to IOF Hindi 👉 https://Subscribe.openinapp.co/IOFHindi\nSubscribe to IOF Telugu 👉 https://Subscribe.openinapp.co/IOFTelugu\nSubscribe to IOF Tamil 👉 https://Subscribe.openinapp.co/IOFTamil\n\nFollow Us On\nFacebook : https://www.facebook.com/indooverseasfilm\nTwitter : https://twitter.com/IOF_India\nInstagram : https://www.instagram.com/iof_india_/\nLinkedln : https://www.linkedin.com/in/indo-overseas-films-india-1a98b8208/\nWebsite : https://www.indooverseasfilms.com\n\nIn association with Divo - Our YouTube  Partner\n\n#Iof #Indooverseasfilmshindi #Hindidubbedmovies",
+    "description": "Enjoy Superhit South Action Hindi Dubbed movie \"Bengal Tiger,\" starring Ravi Teja, Tamannaah Bhatia, Raashii Khanna, Boman Irani, Nassar, Nagineedu, Rao Ramesh, Raghu Babu, Sayaji Shinde, Brahmanandam, Posani Krishna Murali, Prudhvi Raj, Tanikella Bharani, Prabha, Sameer, Surekha Vani, Shyamala, Pragathi, Pavitra Lokesh, Priya. Directed by Sampath Nandi.\n\n#raviteja #raashikhanna #tamannaahbhatia #tammannah #bomanirani #brahmanandam #southmovie #hindidubbed #southaction #southindiancinema \n\nCredits:\nMovie: Bengal Tiger (2015)\nDirector: Sampath Nandi\nProducer: K. K. Radhamohan\nMusic: Bheems Ceciroleo\nStarcast: Ravi Teja, Tamannaah Bhatia, Raashii Khanna, Boman Irani, Nassar, Nagineedu, Rao Ramesh, Raghu Babu, Sayaji Shinde, Brahmanandam, Posani Krishna Murali & others.\n\nDisclaimer: We are only the right holders of this content. Any opinions expressed in this Film may purely be of the director or the original producers but are not our personal opinions and we do not assume any responsibility or liability for the same.\n\nJoin Us:\n► YouTube: http://bit.ly/RKDMultiplex\n► Facebook: https://www.facebook.com/RKDStudios\n► Twitter: https://twitter.com/RKDStudios",
     "metadata": {
-      "year": 2023,
+      "year": 2015,
       "genre": [],
-      "durationSeconds": 6517
+      "durationSeconds": 8259
     },
     "statistics": {
-      "views": 251192,
-      "likes": 1153
+      "views": 889200,
+      "likes": 3641
     },
-    "publishedAt": "2026-11-27T13:30:05Z",
+    "publishedAt": "2026-11-22T11:30:07Z",
     "verification": {
       "status": "verified",
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 61.94,
-      "recommendationScore": 58.47
+      "trendingScore": 61.83,
+      "recommendationScore": 60.45
     }
   },
   {
@@ -1036,8 +1036,8 @@
       "durationSeconds": 8123
     },
     "statistics": {
-      "views": 15868183,
-      "likes": 80751
+      "views": 16067114,
+      "likes": 81336
     },
     "publishedAt": "2026-11-06T12:30:32Z",
     "verification": {
@@ -1045,8 +1045,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 61.93,
-      "recommendationScore": 65.39
+      "trendingScore": 61.76,
+      "recommendationScore": 65.33
     }
   }
 ]
