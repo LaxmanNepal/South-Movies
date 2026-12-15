@@ -1,10 +1,5 @@
 [
   {
-    "name": "RG Entertainment",
-    "channelId": "UCgfO009hB_847kwL6NQnn-w",
-    "channelUrl": "https://www.youtube.com/channel/UCgfO009hB_847kwL6NQnn-w"
-  },
-  {
     "name": "Goldmines",
     "channelId": "UCyoXW-Dse7fURq30EWl_CUA",
     "channelUrl": "https://www.youtube.com/channel/UCyoXW-Dse7fURq30EWl_CUA"
@@ -23,6 +18,11 @@
     "name": "RKD Multiplex",
     "channelId": "UCL0f2RzwTMJc02Lg9DdcgNw",
     "channelUrl": "https://www.youtube.com/channel/UCL0f2RzwTMJc02Lg9DdcgNw"
+  },
+  {
+    "name": "GoldminesAction",
+    "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
+    "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
   },
   {
     "name": "Wamindia Movies",
@@ -45,9 +45,14 @@
     "channelUrl": "https://www.youtube.com/channel/UCSx_w4q5PkAOg9i45uMFHmA"
   },
   {
-    "name": "GoldminesAction",
-    "channelId": "UCY7tB-mpvlQeWgaCCS1Cmwg",
-    "channelUrl": "https://www.youtube.com/channel/UCY7tB-mpvlQeWgaCCS1Cmwg"
+    "name": "RG Entertainment",
+    "channelId": "UCgfO009hB_847kwL6NQnn-w",
+    "channelUrl": "https://www.youtube.com/channel/UCgfO009hB_847kwL6NQnn-w"
+  },
+  {
+    "name": "WamIndia Select Movies",
+    "channelId": "UC_sXBvPWlKbvKfrzHiqxYhg",
+    "channelUrl": "https://www.youtube.com/channel/UC_sXBvPWlKbvKfrzHiqxYhg"
   },
   {
     "name": "Goldmines Premiere",
@@ -55,9 +60,9 @@
     "channelUrl": "https://www.youtube.com/channel/UCvUctuMp58UD_kQtcWcNCjw"
   },
   {
-    "name": "WamIndia Select Movies",
-    "channelId": "UC_sXBvPWlKbvKfrzHiqxYhg",
-    "channelUrl": "https://www.youtube.com/channel/UC_sXBvPWlKbvKfrzHiqxYhg"
+    "name": "Goldmines Housefull",
+    "channelId": "UC2aBjYYDkwN5LLSB8957KZQ",
+    "channelUrl": "https://www.youtube.com/channel/UC2aBjYYDkwN5LLSB8957KZQ"
   },
   {
     "name": "RKD Studios",
@@ -68,11 +73,6 @@
     "name": "Aditya Movies",
     "channelId": "UCX_uPA_dGf7wXjuMEaSKLJA",
     "channelUrl": "https://www.youtube.com/channel/UCX_uPA_dGf7wXjuMEaSKLJA"
-  },
-  {
-    "name": "Goldmines Housefull",
-    "channelId": "UC2aBjYYDkwN5LLSB8957KZQ",
-    "channelUrl": "https://www.youtube.com/channel/UC2aBjYYDkwN5LLSB8957KZQ"
   },
   {
     "name": "Goldmines Movies",
