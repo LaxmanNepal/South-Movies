@@ -6,8 +6,8 @@
   "videosScanned": 8937,
   "rejections": {
     "not_public_or_embeddable": 285,
-    "bad_content": 2459,
-    "too_short": 2285,
+    "bad_content": 2460,
+    "too_short": 2284,
     "not_hindi_dubbed": 761,
     "not_movie": 507,
     "unknown": 0
@@ -68,7 +68,7 @@
   "probableSources": 0,
   "unknownSources": 0,
   "brokenSources": 0,
-  "latestUpdate": "2026-12-21T15:06:34.996941+00:00",
+  "latestUpdate": "2026-12-22T00:34:43.880190+00:00",
   "catalogGrowth": 2480,
   "languageScope": "South Indian cinema",
   "audioScope": "Hindi dubbed only",
