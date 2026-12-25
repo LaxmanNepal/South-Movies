@@ -1,10 +1,5 @@
 [
   {
-    "name": "Ultra Movie Parlour",
-    "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw",
-    "channelUrl": "https://www.youtube.com/channel/UCYauDsl-rswjQGpA0_-Z9Pw"
-  },
-  {
     "name": "Goldmines",
     "channelId": "UCyoXW-Dse7fURq30EWl_CUA",
     "channelUrl": "https://www.youtube.com/channel/UCyoXW-Dse7fURq30EWl_CUA"
@@ -18,6 +13,11 @@
     "name": "WamIndia Select Movies",
     "channelId": "UC_sXBvPWlKbvKfrzHiqxYhg",
     "channelUrl": "https://www.youtube.com/channel/UC_sXBvPWlKbvKfrzHiqxYhg"
+  },
+  {
+    "name": "Ultra Movie Parlour",
+    "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw",
+    "channelUrl": "https://www.youtube.com/channel/UCYauDsl-rswjQGpA0_-Z9Pw"
   },
   {
     "name": "IOF - Hindi",
