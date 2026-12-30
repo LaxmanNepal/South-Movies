@@ -21,8 +21,8 @@
       "durationSeconds": 7369
     },
     "statistics": {
-      "views": 4386970,
-      "likes": 37757
+      "views": 4536313,
+      "likes": 39554
     },
     "publishedAt": "2026-12-27T17:30:10Z",
     "verification": {
@@ -30,8 +30,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 69.54,
-      "recommendationScore": 67.65
+      "trendingScore": 69.53,
+      "recommendationScore": 67.71
     }
   },
   {
@@ -56,8 +56,8 @@
       "durationSeconds": 6619
     },
     "statistics": {
-      "views": 3271666,
-      "likes": 7457
+      "views": 3340285,
+      "likes": 7644
     },
     "publishedAt": "2026-12-26T11:30:05Z",
     "verification": {
@@ -65,8 +65,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 67.07,
-      "recommendationScore": 65.17
+      "trendingScore": 67.01,
+      "recommendationScore": 65.18
     }
   },
   {
@@ -91,8 +91,8 @@
       "durationSeconds": 9320
     },
     "statistics": {
-      "views": 571888,
-      "likes": 4281
+      "views": 577037,
+      "likes": 4334
     },
     "publishedAt": "2026-12-25T11:30:28Z",
     "verification": {
@@ -100,8 +100,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.89,
-      "recommendationScore": 62.22
+      "trendingScore": 65.83,
+      "recommendationScore": 62.21
     }
   },
   {
@@ -126,8 +126,8 @@
       "durationSeconds": 7360
     },
     "statistics": {
-      "views": 949189,
-      "likes": 3980
+      "views": 963977,
+      "likes": 4079
     },
     "publishedAt": "2026-12-24T13:00:19Z",
     "verification": {
@@ -135,7 +135,7 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.38,
+      "trendingScore": 65.33,
       "recommendationScore": 62.44
     }
   },
@@ -161,8 +161,8 @@
       "durationSeconds": 7215
     },
     "statistics": {
-      "views": 11287712,
-      "likes": 55497
+      "views": 11302678,
+      "likes": 55599
     },
     "publishedAt": "2026-12-11T10:30:22Z",
     "verification": {
@@ -170,8 +170,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.04,
-      "recommendationScore": 66.45
+      "trendingScore": 64.97,
+      "recommendationScore": 66.41
     }
   },
   {
@@ -196,8 +196,8 @@
       "durationSeconds": 9154
     },
     "statistics": {
-      "views": 228460,
-      "likes": 1960
+      "views": 231113,
+      "likes": 1984
     },
     "publishedAt": "2026-12-25T04:30:16Z",
     "verification": {
@@ -205,8 +205,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.9,
-      "recommendationScore": 60.3
+      "trendingScore": 64.84,
+      "recommendationScore": 60.28
     }
   },
   {
@@ -231,8 +231,8 @@
       "durationSeconds": 8694
     },
     "statistics": {
-      "views": 232192,
-      "likes": 863
+      "views": 234386,
+      "likes": 874
     },
     "publishedAt": "2026-12-28T11:30:10Z",
     "verification": {
@@ -240,8 +240,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.63,
-      "recommendationScore": 59.66
+      "trendingScore": 64.56,
+      "recommendationScore": 59.63
     }
   },
   {
@@ -266,8 +266,8 @@
       "durationSeconds": 8268
     },
     "statistics": {
-      "views": 507222,
-      "likes": 2699
+      "views": 508090,
+      "likes": 2706
     },
     "publishedAt": "2026-12-23T13:30:26Z",
     "verification": {
@@ -275,8 +275,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.57,
-      "recommendationScore": 61.1
+      "trendingScore": 64.49,
+      "recommendationScore": 61.06
     }
   },
   {
@@ -301,8 +301,8 @@
       "durationSeconds": 7628
     },
     "statistics": {
-      "views": 458676,
-      "likes": 1188
+      "views": 461108,
+      "likes": 1191
     },
     "publishedAt": "2026-12-25T13:00:36Z",
     "verification": {
@@ -310,8 +310,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.3,
-      "recommendationScore": 60.49
+      "trendingScore": 64.22,
+      "recommendationScore": 60.46
     }
   },
   {
@@ -336,8 +336,8 @@
       "durationSeconds": 8257
     },
     "statistics": {
-      "views": 1563536,
-      "likes": 3492
+      "views": 1568179,
+      "likes": 3502
     },
     "publishedAt": "2026-12-19T13:00:23Z",
     "verification": {
@@ -345,8 +345,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.02,
-      "recommendationScore": 62.34
+      "trendingScore": 63.94,
+      "recommendationScore": 62.3
     }
   },
   {
@@ -371,7 +371,7 @@
       "durationSeconds": 8065
     },
     "statistics": {
-      "views": 1218299,
+      "views": 1219632,
       "likes": 3917
     },
     "publishedAt": "2026-12-19T11:30:23Z",
@@ -380,8 +380,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.94,
-      "recommendationScore": 61.99
+      "trendingScore": 63.86,
+      "recommendationScore": 61.95
     }
   },
   {
@@ -406,8 +406,8 @@
       "durationSeconds": 7988
     },
     "statistics": {
-      "views": 613420,
-      "likes": 1557
+      "views": 615788,
+      "likes": 1566
     },
     "publishedAt": "2026-12-22T14:30:21Z",
     "verification": {
@@ -415,8 +415,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.78,
-      "recommendationScore": 60.7
+      "trendingScore": 63.71,
+      "recommendationScore": 60.66
     }
   }
 ]

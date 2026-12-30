@@ -21,8 +21,8 @@
       "durationSeconds": 7369
     },
     "statistics": {
-      "views": 4386970,
-      "likes": 37757
+      "views": 4536313,
+      "likes": 39554
     },
     "publishedAt": "2026-12-27T17:30:10Z",
     "verification": {
@@ -30,8 +30,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 69.54,
-      "recommendationScore": 67.65
+      "trendingScore": 69.53,
+      "recommendationScore": 67.71
     }
   },
   {
@@ -56,8 +56,8 @@
       "durationSeconds": 6619
     },
     "statistics": {
-      "views": 3271666,
-      "likes": 7457
+      "views": 3340285,
+      "likes": 7644
     },
     "publishedAt": "2026-12-26T11:30:05Z",
     "verification": {
@@ -65,8 +65,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 67.07,
-      "recommendationScore": 65.17
+      "trendingScore": 67.01,
+      "recommendationScore": 65.18
     }
   },
   {
@@ -91,8 +91,8 @@
       "durationSeconds": 9320
     },
     "statistics": {
-      "views": 571888,
-      "likes": 4281
+      "views": 577037,
+      "likes": 4334
     },
     "publishedAt": "2026-12-25T11:30:28Z",
     "verification": {
@@ -100,8 +100,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.89,
-      "recommendationScore": 62.22
+      "trendingScore": 65.83,
+      "recommendationScore": 62.21
     }
   },
   {
@@ -126,8 +126,8 @@
       "durationSeconds": 7360
     },
     "statistics": {
-      "views": 949189,
-      "likes": 3980
+      "views": 963977,
+      "likes": 4079
     },
     "publishedAt": "2026-12-24T13:00:19Z",
     "verification": {
@@ -135,7 +135,7 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.38,
+      "trendingScore": 65.33,
       "recommendationScore": 62.44
     }
   },
@@ -161,8 +161,8 @@
       "durationSeconds": 7215
     },
     "statistics": {
-      "views": 11287712,
-      "likes": 55497
+      "views": 11302678,
+      "likes": 55599
     },
     "publishedAt": "2026-12-11T10:30:22Z",
     "verification": {
@@ -170,8 +170,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 65.04,
-      "recommendationScore": 66.45
+      "trendingScore": 64.97,
+      "recommendationScore": 66.41
     }
   },
   {
@@ -196,8 +196,8 @@
       "durationSeconds": 9154
     },
     "statistics": {
-      "views": 228460,
-      "likes": 1960
+      "views": 231113,
+      "likes": 1984
     },
     "publishedAt": "2026-12-25T04:30:16Z",
     "verification": {
@@ -205,8 +205,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.9,
-      "recommendationScore": 60.3
+      "trendingScore": 64.84,
+      "recommendationScore": 60.28
     }
   },
   {
@@ -231,8 +231,8 @@
       "durationSeconds": 8694
     },
     "statistics": {
-      "views": 232192,
-      "likes": 863
+      "views": 234386,
+      "likes": 874
     },
     "publishedAt": "2026-12-28T11:30:10Z",
     "verification": {
@@ -240,8 +240,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.63,
-      "recommendationScore": 59.66
+      "trendingScore": 64.56,
+      "recommendationScore": 59.63
     }
   },
   {
@@ -266,8 +266,8 @@
       "durationSeconds": 8268
     },
     "statistics": {
-      "views": 507222,
-      "likes": 2699
+      "views": 508090,
+      "likes": 2706
     },
     "publishedAt": "2026-12-23T13:30:26Z",
     "verification": {
@@ -275,8 +275,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.57,
-      "recommendationScore": 61.1
+      "trendingScore": 64.49,
+      "recommendationScore": 61.06
     }
   },
   {
@@ -301,8 +301,8 @@
       "durationSeconds": 7628
     },
     "statistics": {
-      "views": 458676,
-      "likes": 1188
+      "views": 461108,
+      "likes": 1191
     },
     "publishedAt": "2026-12-25T13:00:36Z",
     "verification": {
@@ -310,8 +310,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.3,
-      "recommendationScore": 60.49
+      "trendingScore": 64.22,
+      "recommendationScore": 60.46
     }
   },
   {
@@ -336,8 +336,8 @@
       "durationSeconds": 8257
     },
     "statistics": {
-      "views": 1563536,
-      "likes": 3492
+      "views": 1568179,
+      "likes": 3502
     },
     "publishedAt": "2026-12-19T13:00:23Z",
     "verification": {
@@ -345,8 +345,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 64.02,
-      "recommendationScore": 62.34
+      "trendingScore": 63.94,
+      "recommendationScore": 62.3
     }
   },
   {
@@ -371,7 +371,7 @@
       "durationSeconds": 8065
     },
     "statistics": {
-      "views": 1218299,
+      "views": 1219632,
       "likes": 3917
     },
     "publishedAt": "2026-12-19T11:30:23Z",
@@ -380,8 +380,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.94,
-      "recommendationScore": 61.99
+      "trendingScore": 63.86,
+      "recommendationScore": 61.95
     }
   },
   {
@@ -406,8 +406,8 @@
       "durationSeconds": 7988
     },
     "statistics": {
-      "views": 613420,
-      "likes": 1557
+      "views": 615788,
+      "likes": 1566
     },
     "publishedAt": "2026-12-22T14:30:21Z",
     "verification": {
@@ -415,8 +415,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.78,
-      "recommendationScore": 60.7
+      "trendingScore": 63.71,
+      "recommendationScore": 60.66
     }
   },
   {
@@ -441,8 +441,8 @@
       "durationSeconds": 7561
     },
     "statistics": {
-      "views": 603925,
-      "likes": 1244
+      "views": 606378,
+      "likes": 1249
     },
     "publishedAt": "2026-12-22T14:30:33Z",
     "verification": {
@@ -450,8 +450,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.63,
-      "recommendationScore": 60.54
+      "trendingScore": 63.56,
+      "recommendationScore": 60.51
     }
   },
   {
@@ -476,8 +476,8 @@
       "durationSeconds": 6485
     },
     "statistics": {
-      "views": 824769,
-      "likes": 2923
+      "views": 827486,
+      "likes": 2938
     },
     "publishedAt": "2026-12-19T11:09:44Z",
     "verification": {
@@ -485,8 +485,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.52,
-      "recommendationScore": 61.16
+      "trendingScore": 63.44,
+      "recommendationScore": 61.12
     }
   },
   {
@@ -511,8 +511,8 @@
       "durationSeconds": 8134
     },
     "statistics": {
-      "views": 17773712,
-      "likes": 71763
+      "views": 17837328,
+      "likes": 71976
     },
     "publishedAt": "2026-12-04T06:30:07Z",
     "verification": {
@@ -520,8 +520,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.51,
-      "recommendationScore": 66.3
+      "trendingScore": 63.44,
+      "recommendationScore": 66.27
     }
   },
   {
@@ -546,8 +546,8 @@
       "durationSeconds": 8180
     },
     "statistics": {
-      "views": 895434,
-      "likes": 3578
+      "views": 897060,
+      "likes": 3584
     },
     "publishedAt": "2026-12-18T14:30:27Z",
     "verification": {
@@ -555,8 +555,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.5,
-      "recommendationScore": 61.33
+      "trendingScore": 63.42,
+      "recommendationScore": 61.29
     }
   },
   {
@@ -581,8 +581,8 @@
       "durationSeconds": 8329
     },
     "statistics": {
-      "views": 580715,
-      "likes": 1522
+      "views": 581634,
+      "likes": 1524
     },
     "publishedAt": "2026-12-21T02:30:18Z",
     "verification": {
@@ -590,8 +590,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.29,
-      "recommendationScore": 60.35
+      "trendingScore": 63.21,
+      "recommendationScore": 60.31
     }
   },
   {
@@ -616,8 +616,8 @@
       "durationSeconds": 6094
     },
     "statistics": {
-      "views": 104150,
-      "likes": 606
+      "views": 105013,
+      "likes": 610
     },
     "publishedAt": "2026-12-25T12:30:26Z",
     "verification": {
@@ -625,8 +625,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.24,
-      "recommendationScore": 57.82
+      "trendingScore": 63.16,
+      "recommendationScore": 57.79
     }
   },
   {
@@ -651,7 +651,7 @@
       "durationSeconds": 6753
     },
     "statistics": {
-      "views": 172569,
+      "views": 173143,
       "likes": 753
     },
     "publishedAt": "2026-12-24T14:30:37Z",
@@ -660,8 +660,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 63.22,
-      "recommendationScore": 58.49
+      "trendingScore": 63.14,
+      "recommendationScore": 58.45
     }
   },
   {
@@ -686,8 +686,8 @@
       "durationSeconds": 6169
     },
     "statistics": {
-      "views": 46288,
-      "likes": 255
+      "views": 46963,
+      "likes": 260
     },
     "publishedAt": "2026-12-28T06:30:19Z",
     "verification": {
@@ -695,8 +695,43 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.95,
-      "recommendationScore": 56.29
+      "trendingScore": 62.88,
+      "recommendationScore": 56.28
+    }
+  },
+  {
+    "id": "d_8dJjQWnUQ",
+    "title": "MAAYAVAN 2026 | Sundeep Kishan, Jackie Shroff | South Indian Sci-Fi Action Movie |HIndi Dubbed Movie",
+    "slug": "maayavan-2026-sundeep-kishan-jackie-shroff-south-indian-sci-fi-action-movie-hindi-dubbed-movie",
+    "youtubeVideoId": "d_8dJjQWnUQ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=d_8dJjQWnUQ",
+    "thumbnail": "https://i.ytimg.com/vi/d_8dJjQWnUQ/maxresdefault.jpg",
+    "language": "Telugu",
+    "audioLanguage": "Hindi",
+    "dubbed": true,
+    "creator": {
+      "name": "Official Southplex Movies",
+      "channelId": "UCdbNMpCun6odxt-mcL0otdw",
+      "channelUrl": "https://www.youtube.com/channel/UCdbNMpCun6odxt-mcL0otdw"
+    },
+    "description": "YouTube Description\nHere’s presenting an intriguing South Indian sci-fi crime thriller MAAYAVAN, starring Sundeep Kishan, Jackie Shroff & Others.\n\nA mysterious series of murders leaves the police puzzled as a determined officer begins investigating a dangerous criminal mystery. As the investigation unfolds, shocking secrets and unbelievable scientific discoveries change everything. Get ready for an edge-of-the-seat cinematic experience packed with suspense, action, mystery and mind-blowing twists.\n\nMovie Name: Maayavan\nOriginal Movie: Maayavan (Tamil)\nStarring: Sundeep Kishan, Jackie Shroff & Others\nDirector: C. V. Kumar\nProducer: C. V. Kumar\nGenre: Sci-Fi | Action | Crime | Thriller\nLanguage: Telugu Dubbed\n\n\nMaayavan, Maayavan Telugu Dubbed, Maayavan Telugu Movie, Maayavan Full Movie, Maayavan Tamil Movie, Sundeep Kishan Movies, Jackie Shroff Movies, Sundeep Kishan Telugu Movies, Jackie Shroff Telugu Movies, Maayavan Movie Telugu, Hollywood Style Sci Fi Movies, South Indian Movies, South Indian Sci Fi Movies, Telugu Dubbed Movies, Latest Telugu Dubbed Movies, Tamil Movies Telugu Dubbed, Sci Fi Thriller Movies, Science Fiction Movies, Crime Thriller Movies, Serial Killer Movies, Mystery Thriller Movies, Time Loop Movies, Mind Blowing Thriller, Psychological Thriller, Police Investigation Movies, Suspense Movies Telugu, Action Thriller Telugu, South Indian Crime Movies, Full Movie Telugu, C V Kumar Movies, Tamil Thriller Movies, Indian Sci Fi Movies, Futuristic Thriller, Mystery Movies Telugu, South Cinema, Telugu Full Movies, Full HD Telugu Movies, Detective Thriller Movies, Crime Investigation Thriller, Supernatural Thriller, Best Sci Fi Movies, Sundeep Kishan Action Movie, Jackie Shroff Action Movie, Telugu Entertainment, Dubbed Movies Telugu, South Indian Thriller Movies, Action Mystery Movies, Shocking Twist Movies, Maayavan 2017, South Indian Cinema\nHashtags\n#Maayavan #SundeepKishan #JackieShroff #TeluguDubbedMovies #SciFiThriller #CrimeThriller #MysteryMovies #SouthIndianMovies #ActionMovies #SouthCinema\"",
+    "metadata": {
+      "year": 2026,
+      "genre": [],
+      "durationSeconds": 7107
+    },
+    "statistics": {
+      "views": 203,
+      "likes": 6
+    },
+    "publishedAt": "2026-12-29T13:30:23Z",
+    "verification": {
+      "status": "verified",
+      "method": "official-channel-whitelist"
+    },
+    "algorithm": {
+      "trendingScore": 62.59,
+      "recommendationScore": 49.68
     }
   },
   {
@@ -721,8 +756,8 @@
       "durationSeconds": 6248
     },
     "statistics": {
-      "views": 690871,
-      "likes": 4430
+      "views": 693535,
+      "likes": 4458
     },
     "publishedAt": "2026-12-14T13:00:12Z",
     "verification": {
@@ -730,8 +765,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.66,
-      "recommendationScore": 60.72
+      "trendingScore": 62.59,
+      "recommendationScore": 60.69
     }
   },
   {
@@ -756,7 +791,7 @@
       "durationSeconds": 5343
     },
     "statistics": {
-      "views": 56524,
+      "views": 57174,
       "likes": 224
     },
     "publishedAt": "2026-12-27T12:30:33Z",
@@ -765,8 +800,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.56,
-      "recommendationScore": 56.25
+      "trendingScore": 62.47,
+      "recommendationScore": 56.22
     }
   },
   {
@@ -791,8 +826,8 @@
       "durationSeconds": 8685
     },
     "statistics": {
-      "views": 466164,
-      "likes": 1175
+      "views": 466896,
+      "likes": 1178
     },
     "publishedAt": "2026-12-19T13:30:05Z",
     "verification": {
@@ -800,8 +835,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.53,
-      "recommendationScore": 59.58
+      "trendingScore": 62.45,
+      "recommendationScore": 59.54
     }
   },
   {
@@ -826,8 +861,8 @@
       "durationSeconds": 7979
     },
     "statistics": {
-      "views": 45941,
-      "likes": 270
+      "views": 46413,
+      "likes": 273
     },
     "publishedAt": "2026-12-26T14:30:30Z",
     "verification": {
@@ -835,8 +870,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.52,
-      "recommendationScore": 56.09
+      "trendingScore": 62.45,
+      "recommendationScore": 56.07
     }
   },
   {
@@ -861,8 +896,8 @@
       "durationSeconds": 7445
     },
     "statistics": {
-      "views": 1218978,
-      "likes": 3557
+      "views": 1225433,
+      "likes": 3586
     },
     "publishedAt": "2026-12-14T11:30:16Z",
     "verification": {
@@ -870,8 +905,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.44,
-      "recommendationScore": 61.17
+      "trendingScore": 62.37,
+      "recommendationScore": 61.14
     }
   },
   {
@@ -896,8 +931,8 @@
       "durationSeconds": 7748
     },
     "statistics": {
-      "views": 176674,
-      "likes": 809
+      "views": 177529,
+      "likes": 811
     },
     "publishedAt": "2026-12-21T13:00:11Z",
     "verification": {
@@ -905,8 +940,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.4,
-      "recommendationScore": 58.12
+      "trendingScore": 62.32,
+      "recommendationScore": 58.09
     }
   },
   {
@@ -931,8 +966,8 @@
       "durationSeconds": 6963
     },
     "statistics": {
-      "views": 104069,
-      "likes": 434
+      "views": 104676,
+      "likes": 442
     },
     "publishedAt": "2026-12-23T13:00:32Z",
     "verification": {
@@ -940,8 +975,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.19,
-      "recommendationScore": 57.09
+      "trendingScore": 62.13,
+      "recommendationScore": 57.07
     }
   },
   {
@@ -966,8 +1001,8 @@
       "durationSeconds": 8036
     },
     "statistics": {
-      "views": 763741,
-      "likes": 2608
+      "views": 772127,
+      "likes": 2664
     },
     "publishedAt": "2026-12-15T05:30:37Z",
     "verification": {
@@ -975,8 +1010,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.17,
-      "recommendationScore": 60.31
+      "trendingScore": 62.12,
+      "recommendationScore": 60.3
     }
   },
   {
@@ -1001,8 +1036,8 @@
       "durationSeconds": 3465
     },
     "statistics": {
-      "views": 22800,
-      "likes": 131
+      "views": 23166,
+      "likes": 132
     },
     "publishedAt": "2026-12-28T11:30:26Z",
     "verification": {
@@ -1010,43 +1045,8 @@
       "method": "official-channel-whitelist"
     },
     "algorithm": {
-      "trendingScore": 62.15,
-      "recommendationScore": 54.72
-    }
-  },
-  {
-    "id": "IpyQBWoT6ik",
-    "title": "Dictator Yudh Ek Jung | New South Action Movie in hindi Dubbed | Bala Krishna | Latest South Movie",
-    "slug": "dictator-yudh-ek-jung-new-south-action-movie-in-hindi-dubbed-bala-krishna-latest-south-movie",
-    "youtubeVideoId": "IpyQBWoT6ik",
-    "youtubeUrl": "https://www.youtube.com/watch?v=IpyQBWoT6ik",
-    "thumbnail": "https://i.ytimg.com/vi/IpyQBWoT6ik/maxresdefault.jpg",
-    "language": "South Indian",
-    "audioLanguage": "Hindi",
-    "dubbed": true,
-    "creator": {
-      "name": "Netplex Movies 2026",
-      "channelId": "UCuqpqRaJJL51ydh801feZJA",
-      "channelUrl": "https://www.youtube.com/channel/UCuqpqRaJJL51ydh801feZJA"
-    },
-    "description": "Dictator Yudh Ek Jung | New South Action Movie in hindi Dubbed | Bala Krishna | Latest South Movie\n\nCredit\nDirector Sriwass\nProducers Eros International, Sriwass\nProduction Banner Eros International, Vedhaaswa Creations\nStory Kona Venkat, Gopimohan\nScreenplay Kona Venkat, Gopimohan, Sriwass\nDialogues M. Rathnam\nMusic Director S. Thaman\nCinematography Chota K. Naidu\nEditor Gautham Raju\n\nMovie synopsis\nChandu is an ordinary supermarket employee who lives a simple life with his in-laws while keeping his mysterious past hidden. When he steps in to rescue an aspiring actress named Indu from dangerous criminals, he becomes entangled in a powerful network of corruption, crime and political influence.\n\nAs circumstances become increasingly dangerous, Chandu's hidden identity is revealed. He is actually Chandrashekar Dharma, a wealthy and influential businessman known as the Dictator. Forced to confront enemies from his past, he returns to his powerful identity to protect his loved ones and bring justice to those responsible for their suffering.\n\nA thrilling action drama filled with powerful confrontations, revenge, family emotions and unexpected twists.",
-    "metadata": {
-      "year": null,
-      "genre": [],
-      "durationSeconds": 7548
-    },
-    "statistics": {
-      "views": 3123999,
-      "likes": 13077
-    },
-    "publishedAt": "2026-12-07T12:30:35Z",
-    "verification": {
-      "status": "verified",
-      "method": "official-channel-whitelist"
-    },
-    "algorithm": {
-      "trendingScore": 62.13,
-      "recommendationScore": 62.7
+      "trendingScore": 62.07,
+      "recommendationScore": 54.7
     }
   }
 ]
