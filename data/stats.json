@@ -1,15 +1,15 @@
 {
-  "totalMovies": 2477,
+  "totalMovies": 2480,
   "officialChannels": 22,
   "registryChannels": 22,
   "unresolvedChannels": 0,
   "videosScanned": 8955,
   "rejections": {
     "not_public_or_embeddable": 275,
-    "bad_content": 2471,
-    "too_short": 2284,
+    "bad_content": 2472,
+    "too_short": 2281,
     "not_hindi_dubbed": 765,
-    "not_movie": 515,
+    "not_movie": 514,
     "unknown": 0
   },
   "byLanguage": {
@@ -17,7 +17,7 @@
     "Tamil": 261,
     "Kannada": 166,
     "Malayalam": 62,
-    "South Indian": 1305
+    "South Indian": 1308
   },
   "byYear": {
     "2026": 365,
@@ -29,8 +29,8 @@
     "2004": 3,
     "2047": 1,
     "2016": 18,
-    "2011": 8,
     "2022": 51,
+    "2011": 8,
     "2024": 231,
     "2002": 4,
     "2018": 20,
@@ -64,12 +64,12 @@
     "1985": 1
   },
   "byGenre": {},
-  "verifiedSources": 2477,
+  "verifiedSources": 2480,
   "probableSources": 0,
   "unknownSources": 0,
   "brokenSources": 0,
-  "latestUpdate": "2027-01-01T19:53:15.156530+00:00",
-  "catalogGrowth": 2477,
+  "latestUpdate": "2027-01-02T06:03:51.145842+00:00",
+  "catalogGrowth": 2480,
   "languageScope": "South Indian cinema",
   "audioScope": "Hindi dubbed only",
   "sourcePolicy": "Verified channel ID whitelist + channel uploads only"
